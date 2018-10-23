@@ -1,5 +1,3 @@
-# Installing ROS
-Tutorial for installing the ROS workspace.
 ## Installing ROS Melodic
 ##### 1. Setup your sources.list
 ```
