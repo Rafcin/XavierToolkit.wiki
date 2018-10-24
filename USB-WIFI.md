@@ -2,6 +2,8 @@ By default USB-WIFI dongles do not work on the Jetson Xavier. How I fixed it was
 Penguin Wireless N USB Adapter for GNU / Linux (TPE-N150USB) from https://www.thinkpenguin.com/gnu-linux/penguin-wireless-n-usb-adapter-gnu-linux-tpe-n150usb
 but you can use any usb that you can support the drivers for, in this case the penguin uses Atheros ath9k_htc drivers but something like a TP-Link Wifi dongle uses Realtek.
 
+____*Before you continue*____, note that you should source /build/envsetup.sh before you start, and then the env script when you run it will also source the other .sh files in build.
+
 Steps:
 1. Install Jetpack
 2. Flash Jetson and if you want do the rest of the setup and install Cuda and everything else.
